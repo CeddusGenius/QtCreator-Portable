@@ -10,11 +10,13 @@ Lanceur C# natif et guide pour rendre Qt Creator 100 % portable sous Windows.
 ## Préparation
 
 ### 1. Récupérer les fichiers de Qt Creator (sans installation)
-Téléchargez l'installateur officiel [Qt Creator](https://qt.io) ou récupérez directement les archives `.7z` brutes dans le sous-dossier `installer_source/` du serveur officiel, puis extrayez le contenu (`bin\`, `lib\`, `share\`, etc.) dans un dossier `App\`.
+1. Rendez-vous sur la page des [Releases officielles de Qt Creator](https://github.com/qt-creator/qt-creator/releases).
+2. Dans la section **Assets**, téléchargez l'archive `.7z` pour Windows (ex. `qtcreator-windows-x64-msvc-*.7z`).
+3. Extrayez tout le contenu de cette archive (`bin\`, `lib\`, `share\`, etc.) dans un dossier nommé `App\`.
 
 ### 2. Structure des dossiers
 Créez un dossier racine (ex. `QtCreator_Portable\`) et placez-y :
-* `App\` : Les fichiers de Qt Creator (contenant `bin\qtcreator.exe`).
+* `App\` : Les fichiers extraits de Qt Creator (contenant `bin\qtcreator.exe`).
 * `launcher.cs` : Le code source du lanceur.
 * `build.bat` : Le script de compilation automatique (extrait l'icône directement depuis `qtcreator.exe`).
 
