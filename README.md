@@ -3,7 +3,7 @@
 Lanceur C# natif et guide pour rendre Qt Creator 100 % portable sous Windows.
 
 ## Fonctionnalités
-* **Exécutable natif sans console :**Binaire graphique compilé via 'csc.exe' sans ouverture d'invite de commandes ('/target:winexe').
+* **Exécutable natif sans console :** Binaire graphique compilé via `csc.exe` sans ouverture d'invite de commandes (`/target:winexe`).
 * **Isolation complète :** Force `-settingspath` vers `Data\Settings\` et redirige `APPDATA`, `LOCALAPPDATA`, `XDG_*` et `TEMP` dans un dossier local `Data\`. Aucune trace laissée sur le PC hôte ni dans le Registre Windows.
 * **Support du glisser-déposer :** Transmet automatiquement les fichiers ou projets glissés sur `QtCreator_Portable.exe`.
 
